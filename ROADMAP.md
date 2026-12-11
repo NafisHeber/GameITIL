@@ -6,7 +6,8 @@
 - [x] Validate JSON and escape user-controlled HTML.
 - [x] JavaScript syntax and logic smoke tests.
 - [ ] Browser end-to-end validation.
-- [ ] Publish reviewed source and configure GitHub Pages.
+- [x] Publish reviewed source.
+- [ ] Configure GitHub Pages.
 - [ ] Initial release after validation.
 - [ ] English and Spanish localization, more scenarios, accessibility and CI.
 - [ ] Explore AI-assisted feedback and ITSM integrations using fictional data.
