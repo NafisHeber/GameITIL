@@ -14,7 +14,7 @@ GameITIL é um projeto de treinamento gamificado para gestão de serviços de TI
 - Arquitetura estática em HTML, CSS e JavaScript.
 
 ### Estado do projeto
-O protótipo está em preparação para publicação. A disponibilização do código, a licença e a demonstração pública dependem da revisão de segurança e dos direitos de distribuição. Os cenários são exemplos didáticos; as responsabilidades de cada nível variam entre organizações. Não se trata de um produto oficial ou certificado pela ITIL.
+O protótipo está em preparação para publicação. A licença MIT foi autorizada e adicionada. O código revisado e a demonstração pública ainda não foram publicados. Os cenários são exemplos didáticos; as responsabilidades de cada nível variam entre organizações. Não se trata de um produto oficial ou certificado pela ITIL.
 
 Consulte [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md) e [ROADMAP.md](ROADMAP.md).
 
@@ -30,8 +30,12 @@ GameITIL (Missão Service Desk) is a gamified IT Service Management training pro
 - Static HTML, CSS and JavaScript architecture.
 
 ### Project status
-The prototype is being prepared for public release. Source availability, licensing and a public demo are pending security and distribution-rights review. The scenarios are educational examples; support-tier responsibilities differ across organizations. This is not an official or certified ITIL product.
+The prototype is being prepared for public release. The MIT license has been authorized and added. The reviewed source and public demo have not yet been published. The scenarios are educational examples; support-tier responsibilities differ across organizations. This is not an official or certified ITIL product.
 
 See the [contribution guide](CONTRIBUTING.md), [security notes](SECURITY.md) and [roadmap](ROADMAP.md).
 
 Maintainer: [NafisHeber](https://github.com/NafisHeber).
+
+## License / Licença
+
+[MIT](LICENSE) — Nafis Heber dos Santos.
