@@ -1,10 +1,14 @@
-# GameITIL — Missão Service Desk
+# ServiceQuest ITSM
+
+**Learn. Troubleshoot. Level up.**
+
+Open-source gamified ITSM training platform.
 
 [Português](#português) · [English](#english)
 
 ## Português
 
-GameITIL é um jogo de treinamento gamificado para gestão de serviços de TI (ITSM), com 30 cenários fictícios (10 por nível N1/N2/N3), 8 incidentes críticos, cronômetro, pontuação, combos, ranking local, feedback, relatório imprimível e editor de perguntas com importação/exportação JSON.
+ServiceQuest ITSM é um jogo de treinamento gamificado para gestão de serviços de TI (ITSM), com 30 cenários fictícios (10 por nível N1/N2/N3), 8 incidentes críticos, cronômetro, pontuação, combos, ranking local, feedback, relatório imprimível e editor de perguntas com importação/exportação JSON.
 
 ### Executar
 
@@ -14,7 +18,7 @@ Os cenários são exemplos educacionais: atribuições por nível variam entre o
 
 ## English
 
-GameITIL is a gamified IT Service Management training game with 30 fictional scenarios (10 each for L1/L2/L3), 8 critical incidents, timers, scoring, combos, a local leaderboard, feedback, printable reports, and a question editor with JSON import/export.
+ServiceQuest ITSM is a gamified IT Service Management training game with 30 fictional scenarios (10 each for L1/L2/L3), 8 critical incidents, timers, scoring, combos, a local leaderboard, feedback, printable reports, and a question editor with JSON import/export.
 
 ### Run locally
 
