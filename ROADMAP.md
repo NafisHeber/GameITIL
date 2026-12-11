@@ -1,11 +1,12 @@
 # Roadmap / Plano de evolução
 
 ## Public release preparation / Preparação da publicação
-- [ ] Verify distribution rights and choose a license.
-- [ ] Sanitize source code and example scenarios.
-- [ ] Remove the embedded administrator password and clearly label local-only editing.
-- [ ] Validate JSON imports and escape untrusted content.
-- [ ] Add smoke tests and document how to run locally.
+- [x] Confirm distribution rights with the maintainer and add MIT license.
+- [x] Sanitize source code and example scenarios in the local release package.
+- [x] Remove the embedded administrator password and clearly label local-only editing in the local release package.
+- [x] Validate JSON imports and escape untrusted content in the local release package.
+- [x] Run local JavaScript logic smoke tests.
+- [ ] Complete browser end-to-end validation and publish source.
 - [ ] Publish reviewed source and configure GitHub Pages.
 - [ ] Publish an initial release after testing.
 
