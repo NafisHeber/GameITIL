@@ -1,18 +1,7 @@
 # Security / Segurança
 
-GameITIL is an educational prototype. A static browser application cannot provide trustworthy administrator authentication or access control. Local storage and browser-side rankings must not be treated as secure, shared or authoritative records.
+This educational game runs entirely in the browser. The editor and rankings are local, not protected or authoritative records. Do not enter real credentials, personal information or operational incidents. Imported scenarios are validated and user-controlled fields are HTML-escaped; this is not a comprehensive security audit.
 
-Do not enter real credentials, personal information or operational incident details.
+Este jogo educacional é executado no navegador. O editor e o ranking são locais, sem autenticação. Não utilize dados reais ou credenciais. A validação e o escape de HTML não substituem uma auditoria de segurança.
 
-Before public release:
-- Remove embedded credentials and institutional identifiers.
-- Review untrusted HTML rendering and validate imported JSON.
-- Review third-party assets and external requests.
-- Verify distribution rights and licensing.
-- Test in a clean browser profile.
-
-Please report suspected vulnerabilities privately to the maintainer using GitHub's private vulnerability reporting feature if enabled. If unavailable, request a private reporting channel without disclosing exploit details in an issue.
-
-## Português
-
-Este protótipo é educacional. Autenticação e armazenamento no navegador não equivalem a controles de segurança de servidor. Não use dados pessoais, credenciais ou informações operacionais reais. Relate vulnerabilidades por canal privado.
+Report vulnerabilities privately through GitHub private vulnerability reporting if enabled, or request a private channel without posting details in public issues.
