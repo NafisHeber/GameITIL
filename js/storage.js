@@ -19,5 +19,5 @@ function saveScenarios(v){safeWrite(LS_KEYS.scenarios,validateScenarios(v));}
 function loadRanking(){const a=safeRead(LS_KEYS.ranking,[]);return Array.isArray(a)?a.filter(r=>r&&typeof r.name==="string"&&r.name.length<=80&&typeof r.date==="string"&&Number.isFinite(r.score)&&Number.isFinite(r.accuracy)).slice(0,20):[];}
 function saveRankingList(v){safeWrite(LS_KEYS.ranking,v);}
 function normalizeConfig(v){v=v&&typeof v==="object"?v:{};return {globalTime:boundedInt(v.globalTime,1,3600,DEFAULT_CONFIG.globalTime),gameName:typeof v.gameName==="string"?v.gameName.slice(0,200):DEFAULT_CONFIG.gameName,footerText:typeof v.footerText==="string"?v.footerText.slice(0,500):DEFAULT_CONFIG.footerText,passingScore:boundedInt(v.passingScore,0,10000000,DEFAULT_CONFIG.passingScore)};}
-function loadConfig(){return normalizeConfig(safeRead(LS_KEYS.config,DEFAULT_CONFIG));}
+function loadConfig(){const v=normalizeConfig(safeRead(LS_KEYS.config,DEFAULT_CONFIG));if(v.gameName==="Missão Service Desk")v.gameName=DEFAULT_CONFIG.gameName;return v;}
 function saveConfig(v){safeWrite(LS_KEYS.config,normalizeConfig(v));}
